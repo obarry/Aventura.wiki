@@ -10,6 +10,7 @@ It is proposed as a Java library providing a medium level API allowing to:
 - Set Camera and Lights
 - Setup a View to be integrated in a User Interface
 - Render the view
+
 Furthermore the API offers also several tools allowing to display Normal vectors, Landmark vectors or edges of the geometry and much more to troubleshoot your application.
 
 Aventura is an interesting laboratory for learning 3D rendering maths and algorithms and it does not aim at specific performances or exceptional features that real-time engines do provide.
