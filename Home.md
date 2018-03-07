@@ -1,6 +1,6 @@
 Welcome to the Aventura wiki!
 
-Aventura is a lightweight 3D rendering engine entirely written in Java without any HW acceleration dependency that can be embedded in any Java application.
+Aventura is a lightweight 3D rendering engine entirely written in Java without any HW acceleration dependency and that can be embedded in any Java application.
 
 ![Aventura Rendering Engine](https://github.com/obarry/Aventura/blob/master/Aventura_moon_and_earth.jpg)
 
