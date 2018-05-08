@@ -6,9 +6,9 @@ Here is an example with Java Swing.
 
 2. Create the environment of the World
 
-2.1 Lighting
+2. 1. Lighting
 
-2.2 Camera
+2. 2. Camera
 
 3. Create the World
 
