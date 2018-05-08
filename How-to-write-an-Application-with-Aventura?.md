@@ -1,6 +1,7 @@
 Here are the main steps for creating an application with Aventura API:
 
 1. Create a Java frame to render a buffered image.
+
 Here is an example with Java Swing.
 
 2. Create the environment of the World
