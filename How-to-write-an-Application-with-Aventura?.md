@@ -4,11 +4,9 @@ Here are the main steps for creating an application with Aventura API:
 
 Here is an example with Java Swing.
 
-2. Create the environment of the World
-
-2. 1. Lighting
-
-2. 2. Camera
+1. Create the environment of the World
+1. 1. Lighting
+1. 1. Camera
 
 3. Create the World
 
