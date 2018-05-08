@@ -4,15 +4,13 @@ Here are the main steps for creating an application with Aventura API:
 
 Here is an example with Java Swing:
 
-`		// Create the frame of the application 
-		// Set the size of the frame
-		frame.setSize(1500,900);
-		
-		`// Create the view to be displayed`
-		`view = new SwingView(context, frame);`
-		
-		`// Create a panel and add it to the frame`
-		`JPanel panel = new JPanel() {`
+`// Create the frame of the application'
+'// Set the size of the frame'
+'frame.setSize(1500,900);'
+'// Create the view to be displayed`
+'view = new SwingView(context, frame);`
+'// Create a panel and add it to the frame`
+'JPanel panel = new JPanel() {`
 			
 		    `public void paintComponent(Graphics graph) {`
 		    	`graph.drawImage(view.getImageView(), 0, 0, null);`
