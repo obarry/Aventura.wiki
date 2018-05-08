@@ -2,12 +2,11 @@ Here are the main steps for creating an application with Aventura API:
 
 1. Create a Java frame to render a buffered image.
 
-Here is an example with Java Swing.
+Here is an example with Java Swing:
 
-`		// Create the frame of the application `
-		`JFrame frame = new JFrame("Test Box with Texture");`
-		`// Set the size of the frame`
-		`frame.setSize(1500,900);`
+`		// Create the frame of the application 
+		// Set the size of the frame
+		frame.setSize(1500,900);
 		
 		`// Create the view to be displayed`
 		`view = new SwingView(context, frame);`
