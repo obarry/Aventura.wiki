@@ -1,0 +1,1 @@
+Here are the main steps for creating an application with Aventura API
